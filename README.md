@@ -372,5 +372,9 @@ update dependencies
 
 - markdown: escape html special characters in code and code span content. marked >= 5 no longer pre-escapes token text
 
+##### 0.0.63
+
+- update dependencies
+
 [npm-image]: https://img.shields.io/npm/v/@magic/transmute.sv
 [npm-url]: https://www.npmjs.com/package/@magic/transmute
