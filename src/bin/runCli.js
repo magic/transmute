@@ -1,25 +1,26 @@
 import fs from 'fs'
 import path from 'path'
 
+import { formatString } from '@magic/format'
 import log from '@magic/log'
 import is from '@magic/types'
 
-import { format } from 'oxfmt'
 import transmute from '../index.js'
 
-// oxfmt's format returns a promise, so the pretty path is async.
+// formatString from @magic/format returns a promise, so the pretty path is async.
 /**
  * @param {string} source
  * @returns {Promise<string>}
  */
 const formatCode = async source => {
-  const result = await format('script.js', source, {
+  const { code } = await formatString(source, {
+    fileName: 'script.js',
     semi: false,
     singleQuote: true,
     trailingComma: 'es5',
   })
 
-  return result.code
+  return code
 }
 
 /**
