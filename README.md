@@ -381,5 +381,9 @@ update dependencies
 - use formatString from @magic/format, removes direct oxfmt dependency
 - update dependencies
 
+##### 0.0.65
+
+- update dependencies
+
 [npm-image]: https://img.shields.io/npm/v/@magic/transmute.sv
 [npm-url]: https://www.npmjs.com/package/@magic/transmute
