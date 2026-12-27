@@ -1,6 +1,6 @@
 {
   "name": "@magic/transmute",
-  "version": "0.0.64",
+  "version": "0.0.65",
   "description": "convert markdown and html to magic function strings.",
   "keywords": [
     "html",
