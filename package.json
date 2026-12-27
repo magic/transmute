@@ -46,14 +46,14 @@
     "check": "npm run tsc && npm run tsc:test && npm run lint"
   },
   "dependencies": {
-    "@magic/cases": "0.0.15",
-    "@magic/cli": "0.0.56",
-    "@magic/entities": "0.0.19",
-    "@magic/format": "0.0.85",
-    "@magic/log": "0.1.26",
-    "@magic/types": "0.1.42",
-    "marked": "18.4.0",
-    "posthtml-parser": "0.13.0"
+    "@magic/cases": "0.0.17",
+    "@magic/cli": "0.0.57",
+    "@magic/entities": "0.0.21",
+    "@magic/format": "0.0.88",
+    "@magic/log": "0.1.28",
+    "@magic/types": "0.1.45",
+    "marked": "18.4.4",
+    "posthtml-parser": "1.0.0"
   },
   "devDependencies": {
     "@magic-modules/git-badges": "0.0.12",
@@ -61,9 +61,9 @@
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.165",
-    "@magic/lint": "0.0.8",
-    "@magic/test": "0.3.63"
+    "@magic/core": "0.0.166",
+    "@magic/lint": "0.0.11",
+    "@magic/test": "0.3.73"
   },
   "engines": {
     "node": ">=14.15.4"
