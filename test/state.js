@@ -16,6 +16,26 @@ ${JSON.stringify(state)}
 
 export default [
   {
+    fn: () => html(stateBlock({ name: 'file' }), { name: 'caller', keep: true }).state,
+    expect: { name: 'file', keep: true },
+    info: 'html merges caller state with file state, preferring the file on conflicts',
+  },
+  {
+    fn: () => md(mdStateBlock({ name: 'file' }), { name: 'caller', keep: true }).state,
+    expect: { name: 'file', keep: true },
+    info: 'markdown keeps caller-only keys when the file overrides a name',
+  },
+  {
+    fn: () => html(stateBlock({ name: 'file' }), { name: 'caller' }).rendered,
+    expect: ["h1({ id: 'hi' }, 'Hello file')"],
+    info: 'html renders the overridden name',
+  },
+  {
+    fn: () => md(mdStateBlock({ name: 'file' }), { name: 'caller' }).rendered,
+    expect: ["h1({ id: 'hello-file' }, 'Hello file')"],
+    info: 'markdown uses the overridden name for the heading and its id',
+  },
+  {
     fn: () => md('# Hello ${state.name}', { name: 'world' }).rendered,
     expect: ["h1({ id: 'hello-world' }, 'Hello world')"],
     info: 'markdown implants state variables from the state argument',
